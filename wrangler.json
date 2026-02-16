@@ -1,0 +1,16 @@
+{
+	"compatibility_date": "2025-10-08",
+	"main": "src/index.ts",
+	"name": "d1-template",
+	"upload_source_maps": true,
+	"d1_databases": [
+		{
+			"binding": "DB",
+			"database_id": "a2b22305-c775-45e6-a630-a718c60536d7",
+			"database_name": "nomi-kai-db"
+		}
+	],
+	"observability": {
+		"enabled": true
+	}
+}
